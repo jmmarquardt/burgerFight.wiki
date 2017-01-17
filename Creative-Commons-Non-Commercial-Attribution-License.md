@@ -38,11 +38,11 @@ If You distribute, publicly display, publicly perform, or publicly digitally per
 
 For the avoidance of doubt, where the Work is a musical composition:
 
-* #### Performance Royalties Under Blanket Licenses
+#### Performance Royalties Under Blanket Licenses
 Licensor reserves the exclusive right to collect whether individually or, in the event that Licensor is a member of a performance rights society (e.g. ASCAP, BMI, SESAC), via that society, royalties for the public performance or public digital performance (e.g. webcast) of the Work if that performance is primarily intended for or directed toward commercial advantage or private monetary compensation.
-* #### Mechanical Rights and Statutory Royalties
+#### Mechanical Rights and Statutory Royalties
 Licensor reserves the exclusive right to collect, whether individually or via a music rights agency or designated agent (e.g. Harry Fox Agency), royalties for any phonorecord You create from the Work ("cover version") and distribute, subject to the compulsory license created by 17 USC Section 115 of the US Copyright Act (or the equivalent in other jurisdictions), if Your distribution of such cover version is primarily intended for or directed toward commercial advantage or private monetary compensation.
-* #### Webcasting Rights and Statutory Royalties
+#### Webcasting Rights and Statutory Royalties
 For the avoidance of doubt, where the Work is a sound recording, Licensor reserves the exclusive right to collect, whether individually or via a performance-rights society (e.g. SoundExchange), royalties for the public digital performance (e.g. webcast) of the Work, subject to the compulsory license created by 17 USC Section 114 of the US Copyright Act (or the equivalent in other jurisdictions), if Your public digital performance is primarily intended for or directed toward commercial advantage or private monetary compensation.
 
 ### 5. Representations, Warranties and Disclaimer
